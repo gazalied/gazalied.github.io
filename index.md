@@ -12,19 +12,11 @@ title: gazalied
 
 > ## urban lab
 > ### [spatio](https://gazalied.github.io/spatio/)
-> next best thing to theotown
-> ### [transmania](https://transmania-gazali.gazali-ed.chatgpt.site)
-> nerd ass transjakarta quiz
-> ### [arteri](https://arteri.gazali-ed.chatgpt.site/)
-> all in one gtfs -> schematic view + phone vr/ar
-> ### [permeo](https://gazalied.github.io/permio/)
-> study of jakarta road's permeabilty + gridded street diagram
+> ### [arteri](https://gazalied.github.io/arteri/)
+> ### [permeo](https://gazalied.github.io/permeo/)
 
 > ## apps
 > ### [clock](https://gazalied.github.io/clock/)
-> clock with task manager
 > ### [greader](https://gazalied.github.io/greader)
-> word for word fast reader
 > ### [orbit](https://grab-orbit-3d-tracker.gazali-ed.chatgpt.site)
-> grab delivery tracker, visualized
-
+> ### [transmania](https://transmania-gazali.gazali-ed.chatgpt.site)
