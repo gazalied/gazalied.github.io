@@ -1,0 +1,213 @@
+{
+  "file": "../arteri-pre-beta-evidence/portland.zip",
+  "key": "portland",
+  "hash": "2718d4ac361f1bd6dda60ee484eb959848e9f5f535ebba65df72632988238f3b",
+  "allCounts": {
+    "routes": 15,
+    "stops": 718,
+    "patterns": 105,
+    "trips": 2932
+  },
+  "selectedRoutes": 15,
+  "imports": 1492,
+  "node": "v24.24.0",
+  "baseline": null,
+  "alphaBundle": null,
+  "preTarget": null,
+  "reformIV": {
+    "compileMs": 3801,
+    "profile": {
+      "corridorMatch": 1055.7,
+      "passengerGraph": 1400.9,
+      "patternGraph": 1029.9,
+      "movementScene": 313.7
+    },
+    "maxRssMiB": 299,
+    "serializedBytes": 1232181,
+    "semantics": {
+      "passengerStops": 718,
+      "unplaced": 0,
+      "attachedStops": 718,
+      "missingRoutes": 0,
+      "patterns": 105,
+      "empty": 0,
+      "broken": 0,
+      "discontinuousPatterns": 0,
+      "foreignArcs": 0,
+      "missingPlatforms": 0,
+      "unorderedCalls": 0
+    },
+    "diagnostics": {
+      "runs": 193,
+      "junctions": 137,
+      "relaxed": 0,
+      "covered": 15,
+      "uncertifiedEdges": 0,
+      "channels": 891,
+      "contractedPatterns": 105,
+      "stationaryPatterns": 0
+    },
+    "locations": {
+      "full-network": {
+        "turnDegrees": 26485,
+        "visibleServices": 15,
+        "lines": 891,
+        "stops": 88,
+        "labels": 47,
+        "segmentsUnder6px": 711,
+        "bends": 145,
+        "lengthPx": 4258,
+        "preferredAnglePercent": 25,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 0,
+        "frameMs": 29.1,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 83,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "portland-central": {
+        "turnDegrees": 6470,
+        "visibleServices": 14,
+        "lines": 331,
+        "stops": 115,
+        "labels": 93,
+        "segmentsUnder6px": 7,
+        "bends": 36,
+        "lengthPx": 8272,
+        "preferredAnglePercent": 33,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 212,
+        "frameMs": 13.6,
+        "finalInk": {
+          "crossings": 173,
+          "connectorCrossings": 173,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            18,
+            86,
+            69
+          ],
+          "envelopePairs": 179,
+          "shallowEnvelopePairs": 46,
+          "unrelatedStationContacts": 0
+        }
+      }
+    }
+  },
+  "candidate": {
+    "compileMs": 2915,
+    "profile": {
+      "corridorMatch": 774.2,
+      "passengerGraph": 1318.9,
+      "patternGraph": 574.6,
+      "movementScene": 246.2
+    },
+    "maxRssMiB": 315,
+    "serializedBytes": 1166289,
+    "semantics": {
+      "passengerStops": 718,
+      "unplaced": 0,
+      "attachedStops": 718,
+      "missingRoutes": 0,
+      "patterns": 105,
+      "empty": 0,
+      "broken": 0,
+      "discontinuousPatterns": 0,
+      "foreignArcs": 0,
+      "missingPlatforms": 0,
+      "unorderedCalls": 0
+    },
+    "diagnostics": {
+      "runs": 193,
+      "junctions": 137,
+      "relaxed": 0,
+      "covered": 15,
+      "uncertifiedEdges": 0,
+      "channels": 891,
+      "contractedPatterns": 105,
+      "stationaryPatterns": 0
+    },
+    "locations": {
+      "full-network": {
+        "turnDegrees": 12329,
+        "visibleServices": 15,
+        "lines": 891,
+        "stops": 91,
+        "labels": 47,
+        "segmentsUnder6px": 711,
+        "bends": 145,
+        "lengthPx": 4259,
+        "preferredAnglePercent": 25,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 0,
+        "frameMs": 24.8,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 87,
+          "shallowEnvelopePairs": 3,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "portland-central": {
+        "turnDegrees": 4754,
+        "visibleServices": 14,
+        "lines": 332,
+        "stops": 115,
+        "labels": 56,
+        "segmentsUnder6px": 7,
+        "bends": 36,
+        "lengthPx": 8272,
+        "preferredAnglePercent": 33,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 212,
+        "frameMs": 26.2,
+        "finalInk": {
+          "crossings": 150,
+          "connectorCrossings": 150,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            18,
+            80,
+            52
+          ],
+          "envelopePairs": 190,
+          "shallowEnvelopePairs": 70,
+          "unrelatedStationContacts": 0
+        }
+      }
+    }
+  }
+}

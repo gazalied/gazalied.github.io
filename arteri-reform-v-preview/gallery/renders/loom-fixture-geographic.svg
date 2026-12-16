@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg height="709.770224" latlng-box="106.776019,-6.211697,106.828103,-6.148303" viewBox="0 0 579.799684 709.770224" width="579.799684" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs />
+    <g>
+        <polyline class="transit-edge-outline line-3" points=" 544.622,633.656 533.051,598.234 501.698,503.515 491.396,472.924 490.47,470.335 489.548,468.368" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-3" points=" 544.622,633.656 533.051,598.234 501.698,503.515 491.396,472.924 490.47,470.335 489.548,468.368" style="fill:none;stroke:#487ab0;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-3" points=" 268.564,690.505 543.765,635.125" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-3" points=" 268.564,690.505 543.765,635.125" style="fill:none;stroke:#487ab0;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-3" points=" 488.353,469.244 486.354,468.871 464.749,468.615 269.963,468.474" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-3" points=" 488.353,469.244 486.354,468.871 464.749,468.615 269.963,468.474" style="fill:none;stroke:#487ab0;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-1" points=" 488.94,466.099 486.669,465.675 464.769,465.415 269.966,465.274" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-1" points=" 488.94,466.099 486.669,465.675 464.769,465.415 269.966,465.274" style="fill:none;stroke:#ca7542;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-3" points=" 268.683,469.753 268.596,689.221" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-3" points=" 268.683,469.753 268.596,689.221" style="fill:none;stroke:#487ab0;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-2" points=" 265.483,469.751 265.396,689.22" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-2" points=" 265.483,469.751 265.396,689.22" style="fill:none;stroke:#087e82;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-1" points=" 265.483,463.993 265.359,282.663 265.218,250.886 265.158,247.023 264.964,245.257" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-1" points=" 265.483,463.993 265.359,282.663 265.218,250.886 265.158,247.023 264.964,245.257" style="fill:none;stroke:#ca7542;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-2" points=" 268.683,463.991 268.559,282.655 268.418,250.854 268.356,246.823 268.145,244.907" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-2" points=" 268.683,463.991 268.559,282.655 268.418,250.854 268.356,246.823 268.145,244.907" style="fill:none;stroke:#087e82;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-2" points=" 266.589,242.855 266.757,241.332 266.91,219.294 266.996,19" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-2" points=" 266.589,242.855 266.757,241.332 266.91,219.294 266.996,19" style="fill:none;stroke:#087e82;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+        <polyline class="transit-edge-outline line-1" points=" 265.206,243.823 263.718,243.458 241.982,243.123 190.373,242.954 44.3091,242.932" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-width:2.1;" />
+        <polyline class="transit-edge line-1" points=" 265.206,243.823 263.718,243.458 241.982,243.123 190.373,242.954 44.3091,242.932" style="fill:none;stroke:#ca7542;;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-3" points=" 544.622,633.656 544.683,634.007 544.641,634.339 544.506,634.635 544.288,634.88 543.996,635.055 543.765,635.125" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-3" points=" 544.622,633.656 544.683,634.007 544.641,634.339 544.506,634.635 544.288,634.88 543.996,635.055 543.765,635.125" style="fill:none;stroke:#487ab0;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-2" points=" 265.483,469.751 265.503,469.287 265.559,468.881 265.647,468.526 265.764,468.218 265.906,467.95 266.07,467.717 266.252,467.513 266.449,467.332 266.656,467.168 266.87,467.015 267.088,466.868 267.306,466.721 267.52,466.569 267.727,466.404 267.923,466.222 268.104,466.017 268.267,465.783 268.409,465.514 268.524,465.204 268.611,464.848 268.665,464.439 268.683,463.991" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-2" points=" 265.483,469.751 265.503,469.287 265.559,468.881 265.647,468.526 265.764,468.218 265.906,467.95 266.07,467.717 266.252,467.513 266.449,467.332 266.656,467.168 266.87,467.015 267.088,466.868 267.306,466.721 267.52,466.569 267.727,466.404 267.923,466.222 268.104,466.017 268.267,465.783 268.409,465.514 268.524,465.204 268.611,464.848 268.665,464.439 268.683,463.991" style="fill:none;stroke:#087e82;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-3" points=" 268.683,469.753 268.729,469.415 268.857,469.111 269.056,468.853 269.313,468.652 269.616,468.522 269.953,468.474 269.963,468.474" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-3" points=" 268.683,469.753 268.729,469.415 268.857,469.111 269.056,468.853 269.313,468.652 269.616,468.522 269.953,468.474 269.963,468.474" style="fill:none;stroke:#487ab0;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-1" points=" 265.483,463.993 265.518,464.276 265.618,464.515 265.777,464.715 265.987,464.878 266.243,465.009 266.537,465.11 266.862,465.185 267.213,465.237 267.581,465.271 267.961,465.29 268.345,465.296 268.728,465.295 269.102,465.288 269.46,465.281 269.795,465.275 269.966,465.274" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-1" points=" 265.483,463.993 265.518,464.276 265.618,464.515 265.777,464.715 265.987,464.878 266.243,465.009 266.537,465.11 266.862,465.185 267.213,465.237 267.581,465.271 267.961,465.29 268.345,465.296 268.728,465.295 269.102,465.288 269.46,465.281 269.795,465.275 269.966,465.274" style="fill:none;stroke:#ca7542;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-1" points=" 265.206,243.823 265.474,243.974 265.422,244.197 265.214,244.494 265.011,244.871 264.964,245.257" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-1" points=" 265.206,243.823 265.474,243.974 265.422,244.197 265.214,244.494 265.011,244.871 264.964,245.257" style="fill:none;stroke:#ca7542;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-2" points=" 266.589,242.855 266.6,243.266 266.72,243.541 266.921,243.721 267.172,243.848 267.445,243.963 267.709,244.108 267.936,244.323 268.095,244.649 268.145,244.907" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-2" points=" 266.589,242.855 266.6,243.266 266.72,243.541 266.921,243.721 267.172,243.848 267.445,243.963 267.709,244.108 267.936,244.323 268.095,244.649 268.145,244.907" style="fill:none;stroke:#087e82;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-1" points=" 488.94,466.099 489.35,466.175 489.566,466.215 489.569,466.216" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-1" points=" 488.94,466.099 489.35,466.175 489.566,466.215 489.569,466.216" style="fill:none;stroke:#ca7542;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-3" points=" 488.353,469.244 488.756,469.137 489.026,468.778 489.129,468.565" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-3" points=" 488.353,469.244 488.756,469.137 489.026,468.778 489.129,468.565" style="fill:none;stroke:#487ab0;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-2" points=" 265.396,689.22 265.396,689.665 265.396,690.078 265.396,690.428 265.396,690.682 265.396,690.811 265.396,690.82" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-2" points=" 265.396,689.22 265.396,689.665 265.396,690.078 265.396,690.428 265.396,690.682 265.396,690.811 265.396,690.82" style="fill:none;stroke:#087e82;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polyline class=" inner-geom-outline line-3" points=" 268.596,689.221 268.505,689.707 268.438,689.878" style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-width:2.1" />
+        <polyline class=" inner-geom  line-3" points=" 268.596,689.221 268.505,689.707 268.438,689.878" style="fill:none;stroke:#487ab0;stroke-linecap:round;stroke-opacity:1;stroke-width:2" />
+    </g>
+    <g>
+        <polygon class="station-poly" fill="white" points=" 541.974,635.696 542.142,636.251 542.416,636.763 542.784,637.211 543.232,637.579 543.744,637.853 544.299,638.021 544.877,638.078 545.454,638.021 546.009,637.853 546.521,637.579 546.97,637.211 547.338,636.763 547.624,636.272 547.898,635.76 548.066,635.205 548.123,634.628 548.066,634.05 547.898,633.495 547.624,632.983 547.256,632.535 546.807,632.166 546.296,631.893 545.74,631.724 545.163,631.668 544.585,631.724 544.03,631.893 543.518,632.166 543.07,632.535 542.702,632.983 542.416,633.474 542.142,633.985 541.974,634.541 541.917,635.118" stroke="black" stroke-width="1" />
+        <polygon class="station-poly" fill="white" points=" 262.959,468.85 263.128,469.406 263.401,469.917 263.77,470.366 264.218,470.734 264.73,471.008 265.285,471.176 265.863,471.233 268.487,471.233 269.064,471.176 269.619,471.008 270.131,470.734 270.58,470.366 270.948,469.917 271.221,469.406 271.39,468.85 271.447,468.273 271.447,465.47 271.39,464.893 271.221,464.337 270.948,463.826 270.58,463.377 270.131,463.009 269.619,462.735 269.064,462.567 268.487,462.51 265.863,462.51 265.285,462.567 264.73,462.735 264.218,463.009 263.77,463.377 263.401,463.826 263.128,464.337 262.959,464.893 262.903,465.47 262.903,468.273" stroke="black" stroke-width="1" />
+        <polygon class="station-poly" fill="white" points=" 261.951,244.515 261.972,244.714 262.141,245.269 262.414,245.781 262.782,246.23 263.231,246.598 263.743,246.871 264.298,247.04 264.875,247.097 265.453,247.04 268.578,246.711 269.133,246.543 269.645,246.269 270.093,245.901 270.461,245.453 270.735,244.941 270.903,244.386 270.96,243.808 270.903,243.231 270.882,243.032 270.714,242.477 270.44,241.965 270.072,241.516 269.624,241.148 269.112,240.875 268.557,240.706 267.979,240.649 267.402,240.706 264.277,241.035 263.722,241.203 263.21,241.477 262.761,241.845 262.393,242.293 262.12,242.805 261.951,243.36 261.894,243.938" stroke="black" stroke-width="1" />
+        <polygon class="station-poly" fill="white" points=" 485.878,471.021 486.046,471.576 486.32,472.088 486.688,472.536 487.136,472.904 487.648,473.178 488.203,473.346 488.781,473.403 489.358,473.346 489.914,473.178 490.425,472.904 490.874,472.536 491.242,472.088 491.515,471.576 491.684,471.021 492.674,465.712 492.731,465.135 492.674,464.557 492.506,464.002 492.232,463.49 491.864,463.042 491.416,462.674 490.904,462.4 490.349,462.232 489.771,462.175 489.194,462.232 488.638,462.4 488.127,462.674 487.678,463.042 487.31,463.49 487.037,464.002 486.868,464.557 485.878,469.866 485.821,470.443" stroke="black" stroke-width="1" />
+        <polygon class="station-poly" fill="white" points=" 41.306,244.709 41.4744,245.264 41.748,245.776 42.1161,246.225 42.5646,246.593 43.0764,246.866 43.6316,247.035 44.2091,247.092 44.4091,247.092 44.9866,247.035 45.5418,246.866 46.0536,246.593 46.5021,246.225 46.8703,245.776 47.1438,245.264 47.3122,244.709 47.3691,244.132 47.3691,241.732 47.3122,241.154 47.1438,240.599 46.8703,240.087 46.5021,239.639 46.0536,239.271 45.5418,238.997 44.9866,238.829 44.4091,238.772 44.2091,238.772 43.6316,238.829 43.0764,238.997 42.5646,239.271 42.1161,239.639 41.748,240.087 41.4744,240.599 41.306,241.154 41.2491,241.732 41.2491,244.132" stroke="black" stroke-width="1" />
+        <polygon class="station-poly" fill="white" points=" 262.893,19.6775 263.061,20.2327 263.335,20.7445 263.703,21.193 264.152,21.5612 264.663,21.8347 265.219,22.0031 265.796,22.06 268.195,22.06 268.773,22.0031 269.328,21.8347 269.84,21.5612 270.288,21.193 270.656,20.7445 270.93,20.2327 271.098,19.6775 271.155,19.1 271.155,18.9 271.098,18.3225 270.93,17.7673 270.656,17.2555 270.288,16.807 269.84,16.4388 269.328,16.1653 268.773,15.9969 268.195,15.94 265.796,15.94 265.219,15.9969 264.663,16.1653 264.152,16.4388 263.703,16.807 263.335,17.2555 263.061,17.7673 262.893,18.3225 262.836,18.9 262.836,19.1" stroke="black" stroke-width="1" />
+        <polygon class="station-poly" fill="white" points=" 261.393,691.397 261.561,691.952 261.834,692.464 262.203,692.913 262.651,693.281 263.163,693.554 263.718,693.723 264.296,693.779 269.696,693.782 270.273,693.725 270.828,693.556 271.34,693.283 271.789,692.915 272.157,692.466 272.43,691.954 272.599,691.399 272.656,690.822 272.599,690.244 272.43,689.689 272.157,689.177 271.789,688.729 271.34,688.36 270.828,688.087 270.273,687.919 269.696,687.862 264.296,687.859 263.718,687.916 263.163,688.085 262.651,688.358 262.203,688.726 261.834,689.175 261.561,689.687 261.393,690.242 261.336,690.819" stroke="black" stroke-width="1" />
+    </g>
+    <g>
+        <defs>
+            <path d="M517.551 564.454 L517.551 564.454 L518.466 567.219" id="textp0" />
+        </defs>
+        <text class="line-label" dy=".75em" font-family="Ubuntu" font-size="4" font-weight="bold">
+            <textPath dy=".75em" startOffset="50%" text-anchor="middle" xlink:href="#textp0">
+                <tspan dx="0" fill="#487ab0">
+                    C
+                </tspan>
+            </textPath>
+        </text>
+        <defs>
+            <path d="M261.305 350.662 L261.305 350.662 L261.312 359.996" id="textp1" />
+        </defs>
+        <text class="line-label" dy=".75em" font-family="Ubuntu" font-size="4" font-weight="bold">
+            <textPath dy=".75em" startOffset="50%" text-anchor="middle" xlink:href="#textp1">
+                <tspan dx="0" fill="#087e82">
+                    A
+                </tspan>
+                <tspan dx="1.33333" fill="#ca7542">
+                    B
+                </tspan>
+            </textPath>
+        </text>
+        <defs>
+            <path d="M261.338 583.083 L261.338 583.083 L261.342 573.75" id="textp2" />
+        </defs>
+        <text class="line-label" dy="0em" font-family="Ubuntu" font-size="4" font-weight="bold">
+            <textPath dy="0em" startOffset="50%" text-anchor="middle" xlink:href="#textp2">
+                <tspan dx="0" fill="#087e82">
+                    A
+                </tspan>
+                <tspan dx="1.33333" fill="#487ab0">
+                    C
+                </tspan>
+            </textPath>
+        </text>
+        <defs>
+            <path d="M165.834 238.85 L165.834 238.85 L168.478 238.851" id="textp3" />
+        </defs>
+        <text class="line-label" dy="0em" font-family="Ubuntu" font-size="4" font-weight="bold">
+            <textPath dy="0em" startOffset="50%" text-anchor="middle" xlink:href="#textp3">
+                <tspan dx="0" fill="#ca7542">
+                    B
+                </tspan>
+            </textPath>
+        </text>
+        <defs>
+            <path d="M271.042 143.756 L271.042 143.756 L271.044 140.177" id="textp4" />
+        </defs>
+        <text class="line-label" dy=".75em" font-family="Ubuntu" font-size="4" font-weight="bold">
+            <textPath dy=".75em" startOffset="50%" text-anchor="middle" xlink:href="#textp4">
+                <tspan dx="0" fill="#087e82">
+                    A
+                </tspan>
+            </textPath>
+        </text>
+        <defs>
+            <path d="M385.136 461.257 L385.136 461.257 L393.449 461.263" id="textp5" />
+        </defs>
+        <text class="line-label" dy="0em" font-family="Ubuntu" font-size="4" font-weight="bold">
+            <textPath dy="0em" startOffset="50%" text-anchor="middle" xlink:href="#textp5">
+                <tspan dx="0" fill="#ca7542">
+                    B
+                </tspan>
+                <tspan dx="1.33333" fill="#487ab0">
+                    C
+                </tspan>
+            </textPath>
+        </text>
+        <defs>
+            <path d="M406.622 666.905 L406.622 666.905 L410.543 666.116" id="textp6" />
+        </defs>
+        <text class="line-label" dy=".75em" font-family="Ubuntu" font-size="4" font-weight="bold">
+            <textPath dy=".75em" startOffset="50%" text-anchor="middle" xlink:href="#textp6">
+                <tspan dx="0" fill="#487ab0">
+                    C
+                </tspan>
+            </textPath>
+        </text>
+    </g>
+    <g>
+        <defs>
+            <path d="M3.00521 240.682 L3.00521 240.682 L37.1481 240.682" id="stlblp0" />
+        </defs>
+        <text class="station-label" dy=".75em" font-family="Ubuntu Condensed" font-size="6" font-weight="bold">
+            <textPath dy=".75em" startOffset="100%" text-anchor="end" xlink:href="#stlblp0">
+                West Station
+            </textPath>
+        </text>
+        <defs>
+            <path d="M274.156 21.25 L274.156 21.25 L311.156 21.25" id="stlblp1" />
+        </defs>
+        <text class="station-label" dy="0em" font-family="Ubuntu Condensed" font-size="6" font-weight="bold">
+            <textPath dy="0em" startOffset="0" text-anchor="start" xlink:href="#stlblp1">
+                North Station
+            </textPath>
+        </text>
+        <defs>
+            <path d="M239.646 464.622 L239.646 464.622 L259.503 464.622" id="stlblp2" />
+        </defs>
+        <text class="station-label" dy=".75em" font-family="Ubuntu Condensed" font-size="6" font-weight="normal">
+            <textPath dy=".75em" startOffset="100%" text-anchor="end" xlink:href="#stlblp2">
+                Central
+            </textPath>
+        </text>
+        <defs>
+            <path d="M274.008 246.378 L274.008 246.378 L296.723 246.378" id="stlblp3" />
+        </defs>
+        <text class="station-label" dy="0em" font-family="Ubuntu Condensed" font-size="6" font-weight="normal">
+            <textPath dy="0em" startOffset="0" text-anchor="start" xlink:href="#stlblp3">
+                Junction
+            </textPath>
+        </text>
+        <defs>
+            <path d="M497.912 470.039 L497.912 470.039 L532.055 470.039" id="stlblp4" />
+        </defs>
+        <text class="station-label" dy="0em" font-family="Ubuntu Condensed" font-size="6" font-weight="bold">
+            <textPath dy="0em" startOffset="0" text-anchor="start" xlink:href="#stlblp4">
+                East Station
+            </textPath>
+        </text>
+        <defs>
+            <path d="M275.656 695.321 L275.656 695.321 L312.656 695.321" id="stlblp5" />
+        </defs>
+        <text class="station-label" dy="0em" font-family="Ubuntu Condensed" font-size="6" font-weight="bold">
+            <textPath dy="0em" startOffset="0" text-anchor="start" xlink:href="#stlblp5">
+                South Station
+            </textPath>
+        </text>
+        <defs>
+            <path d="M551.228 637.123 L551.228 637.123 L576.8 637.123" id="stlblp6" />
+        </defs>
+        <text class="station-label" dy="0em" font-family="Ubuntu Condensed" font-size="6" font-weight="normal">
+            <textPath dy="0em" startOffset="0" text-anchor="start" xlink:href="#stlblp6">
+                Riverside
+            </textPath>
+        </text>
+    </g>
+</svg>

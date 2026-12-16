@@ -1,0 +1,1769 @@
+{
+  "file": "../arteri-pages-qa/transjakarta.zip",
+  "key": "transjakarta",
+  "hash": "6f0c4f9161f3e930efe72d0cefc205dcbcb5fd74d9b8f013a3343d23131fc297",
+  "allCounts": {
+    "routes": 241,
+    "stops": 7875,
+    "patterns": 691,
+    "trips": 694
+  },
+  "selectedRoutes": 241,
+  "imports": 2390,
+  "node": "v24.24.0",
+  "baseline": null,
+  "alphaBundle": null,
+  "preTarget": null,
+  "reformIV": {
+    "compileMs": 19547,
+    "profile": {
+      "corridorMatch": 6656.4,
+      "passengerGraph": 6292.1,
+      "patternGraph": 3418.7,
+      "movementScene": 3179.7
+    },
+    "maxRssMiB": 653,
+    "serializedBytes": 15959347,
+    "semantics": {
+      "passengerStops": 7875,
+      "unplaced": 0,
+      "attachedStops": 7875,
+      "missingRoutes": 0,
+      "patterns": 691,
+      "empty": 0,
+      "broken": 0,
+      "discontinuousPatterns": 0,
+      "foreignArcs": 0,
+      "missingPlatforms": 0,
+      "unorderedCalls": 0
+    },
+    "diagnostics": {
+      "runs": 2377,
+      "junctions": 1599,
+      "relaxed": 55,
+      "covered": 241,
+      "uncertifiedEdges": 0,
+      "channels": 7092,
+      "contractedPatterns": 691,
+      "stationaryPatterns": 0
+    },
+    "locations": {
+      "full-network": {
+        "turnDegrees": 163287,
+        "visibleServices": 241,
+        "lines": 7092,
+        "stops": 101,
+        "labels": 49,
+        "segmentsUnder6px": 10343,
+        "bends": 1521,
+        "lengthPx": 19017,
+        "preferredAnglePercent": 29,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 0,
+        "frameMs": 102.2,
+        "finalInk": {
+          "crossings": 8,
+          "connectorCrossings": 0,
+          "offsetCrossings": 8,
+          "crossingsByAngle": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "envelopePairs": 1542,
+          "shallowEnvelopePairs": 121,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "menteng-gondangdia": {
+        "turnDegrees": 3312,
+        "visibleServices": 20,
+        "lines": 198,
+        "stops": 47,
+        "labels": 20,
+        "segmentsUnder6px": 0,
+        "bends": 23,
+        "lengthPx": 6883,
+        "preferredAnglePercent": 19,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 119,
+        "frameMs": 95.1,
+        "finalInk": {
+          "crossings": 131,
+          "connectorCrossings": 131,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            1,
+            16,
+            48,
+            66
+          ],
+          "envelopePairs": 144,
+          "shallowEnvelopePairs": 32,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "bundaran-hi-tosari": {
+        "turnDegrees": 717,
+        "visibleServices": 19,
+        "lines": 97,
+        "stops": 19,
+        "labels": 17,
+        "segmentsUnder6px": 0,
+        "bends": 10,
+        "lengthPx": 4201,
+        "preferredAnglePercent": 38,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 64,
+        "frameMs": 22.6,
+        "finalInk": {
+          "crossings": 25,
+          "connectorCrossings": 25,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            3,
+            11,
+            11
+          ],
+          "envelopePairs": 27,
+          "shallowEnvelopePairs": 9,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "sudirman-thamrin-monas": {
+        "turnDegrees": 8981,
+        "visibleServices": 34,
+        "lines": 536,
+        "stops": 99,
+        "labels": 42,
+        "segmentsUnder6px": 1,
+        "bends": 28,
+        "lengthPx": 12080,
+        "preferredAnglePercent": 40,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 383,
+        "frameMs": 46.9,
+        "finalInk": {
+          "crossings": 614,
+          "connectorCrossings": 613,
+          "offsetCrossings": 1,
+          "crossingsByAngle": [
+            26,
+            98,
+            250,
+            240
+          ],
+          "envelopePairs": 661,
+          "shallowEnvelopePairs": 187,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "casablanca-karet": {
+        "turnDegrees": 3381,
+        "visibleServices": 20,
+        "lines": 228,
+        "stops": 49,
+        "labels": 15,
+        "segmentsUnder6px": 0,
+        "bends": 48,
+        "lengthPx": 12862,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 75,
+        "frameMs": 8.4,
+        "finalInk": {
+          "crossings": 102,
+          "connectorCrossings": 102,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            6,
+            27,
+            69
+          ],
+          "envelopePairs": 104,
+          "shallowEnvelopePairs": 16,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "csw-asean-blok-m": {
+        "turnDegrees": 118,
+        "visibleServices": 25,
+        "lines": 130,
+        "stops": 24,
+        "labels": 19,
+        "segmentsUnder6px": 0,
+        "bends": 14,
+        "lengthPx": 3815,
+        "preferredAnglePercent": 65,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 129,
+        "frameMs": 3.7,
+        "finalInk": {
+          "crossings": 60,
+          "connectorCrossings": 60,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            3,
+            10,
+            27,
+            20
+          ],
+          "envelopePairs": 75,
+          "shallowEnvelopePairs": 30,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "simpang-kuningan-mampang": {
+        "turnDegrees": 2867,
+        "visibleServices": 28,
+        "lines": 161,
+        "stops": 21,
+        "labels": 20,
+        "segmentsUnder6px": 0,
+        "bends": 1,
+        "lengthPx": 2871,
+        "preferredAnglePercent": 24,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 119,
+        "frameMs": 8,
+        "finalInk": {
+          "crossings": 428,
+          "connectorCrossings": 428,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            6,
+            62,
+            158,
+            202
+          ],
+          "envelopePairs": 443,
+          "shallowEnvelopePairs": 64,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "senen": {
+        "turnDegrees": 3027,
+        "visibleServices": 19,
+        "lines": 206,
+        "stops": 34,
+        "labels": 22,
+        "segmentsUnder6px": 0,
+        "bends": 10,
+        "lengthPx": 3454,
+        "preferredAnglePercent": 15,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 152,
+        "frameMs": 16.1,
+        "finalInk": {
+          "crossings": 168,
+          "connectorCrossings": 168,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            2,
+            22,
+            80,
+            64
+          ],
+          "envelopePairs": 178,
+          "shallowEnvelopePairs": 42,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "bundaran-senayan": {
+        "turnDegrees": 1648,
+        "visibleServices": 20,
+        "lines": 78,
+        "stops": 8,
+        "labels": 8,
+        "segmentsUnder6px": 0,
+        "bends": 3,
+        "lengthPx": 3125,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 44,
+        "frameMs": 7.3,
+        "finalInk": {
+          "crossings": 32,
+          "connectorCrossings": 32,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            4,
+            9,
+            16,
+            3
+          ],
+          "envelopePairs": 35,
+          "shallowEnvelopePairs": 9,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "pengendapan-kahfi-ii": {
+        "turnDegrees": 778,
+        "visibleServices": 3,
+        "lines": 19,
+        "stops": 9,
+        "labels": 9,
+        "segmentsUnder6px": 0,
+        "bends": 0,
+        "lengthPx": 0,
+        "preferredAnglePercent": null,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 8,
+        "frameMs": 7.4,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "andara-margasatwa": {
+        "turnDegrees": 1926,
+        "visibleServices": 9,
+        "lines": 91,
+        "stops": 19,
+        "labels": 19,
+        "segmentsUnder6px": 0,
+        "bends": 2,
+        "lengthPx": 475,
+        "preferredAnglePercent": 25,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 47,
+        "frameMs": 3.8,
+        "finalInk": {
+          "crossings": 37,
+          "connectorCrossings": 37,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            1,
+            0,
+            11,
+            25
+          ],
+          "envelopePairs": 43,
+          "shallowEnvelopePairs": 14,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "ragunan-jagakarsa": {
+        "turnDegrees": 3727,
+        "visibleServices": 17,
+        "lines": 155,
+        "stops": 50,
+        "labels": 31,
+        "segmentsUnder6px": 0,
+        "bends": 7,
+        "lengthPx": 2936,
+        "preferredAnglePercent": 31,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 47,
+        "frameMs": 11.6,
+        "finalInk": {
+          "crossings": 20,
+          "connectorCrossings": 20,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            1,
+            11,
+            8
+          ],
+          "envelopePairs": 23,
+          "shallowEnvelopePairs": 10,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "kota-bambu-kemanggisan": {
+        "turnDegrees": 2282,
+        "visibleServices": 18,
+        "lines": 148,
+        "stops": 28,
+        "labels": 28,
+        "segmentsUnder6px": 0,
+        "bends": 13,
+        "lengthPx": 2519,
+        "preferredAnglePercent": 50,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 47,
+        "frameMs": 26.4,
+        "finalInk": {
+          "crossings": 2,
+          "connectorCrossings": 2,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "envelopePairs": 8,
+          "shallowEnvelopePairs": 6,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "slipi-petamburan": {
+        "turnDegrees": 3811,
+        "visibleServices": 21,
+        "lines": 103,
+        "stops": 15,
+        "labels": 15,
+        "segmentsUnder6px": 0,
+        "bends": 2,
+        "lengthPx": 1672,
+        "preferredAnglePercent": 8,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 44,
+        "frameMs": 4.1,
+        "finalInk": {
+          "crossings": 98,
+          "connectorCrossings": 96,
+          "offsetCrossings": 2,
+          "crossingsByAngle": [
+            3,
+            10,
+            33,
+            52
+          ],
+          "envelopePairs": 121,
+          "shallowEnvelopePairs": 12,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d41-sawangan": {
+        "turnDegrees": 1842,
+        "visibleServices": 1,
+        "lines": 96,
+        "stops": 11,
+        "labels": 10,
+        "segmentsUnder6px": 512,
+        "bends": 149,
+        "lengthPx": 10092,
+        "preferredAnglePercent": 33,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 32,
+        "frameMs": 12,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d11-depok-cibubur": {
+        "turnDegrees": 1903,
+        "visibleServices": 1,
+        "lines": 127,
+        "stops": 6,
+        "labels": 6,
+        "segmentsUnder6px": 2492,
+        "bends": 529,
+        "lengthPx": 26753,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 37,
+        "frameMs": 26.4,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d31-d32-cinere": {
+        "turnDegrees": 4541,
+        "visibleServices": 2,
+        "lines": 205,
+        "stops": 10,
+        "labels": 10,
+        "segmentsUnder6px": 4662,
+        "bends": 991,
+        "lengthPx": 41151,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 66,
+        "frameMs": 27.7,
+        "finalInk": {
+          "crossings": 2,
+          "connectorCrossings": 2,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "envelopePairs": 146,
+          "shallowEnvelopePairs": 79,
+          "unrelatedStationContacts": 0
+        }
+      }
+    }
+  },
+  "candidate": {
+    "compileMs": 14004,
+    "profile": {
+      "corridorMatch": 2328.8,
+      "passengerGraph": 5335,
+      "patternGraph": 3215.2,
+      "movementScene": 3123.9
+    },
+    "maxRssMiB": 821,
+    "serializedBytes": 15711809,
+    "semantics": {
+      "passengerStops": 7875,
+      "unplaced": 0,
+      "attachedStops": 7875,
+      "missingRoutes": 0,
+      "patterns": 691,
+      "empty": 0,
+      "broken": 0,
+      "discontinuousPatterns": 0,
+      "foreignArcs": 0,
+      "missingPlatforms": 0,
+      "unorderedCalls": 0
+    },
+    "diagnostics": {
+      "runs": 2377,
+      "junctions": 1599,
+      "relaxed": 66,
+      "covered": 241,
+      "uncertifiedEdges": 0,
+      "channels": 7092,
+      "contractedPatterns": 691,
+      "stationaryPatterns": 0
+    },
+    "locations": {
+      "full-network": {
+        "turnDegrees": 118845,
+        "visibleServices": 241,
+        "lines": 7092,
+        "stops": 101,
+        "labels": 57,
+        "segmentsUnder6px": 10343,
+        "bends": 1521,
+        "lengthPx": 19016,
+        "preferredAnglePercent": 29,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 0,
+        "frameMs": 87.2,
+        "finalInk": {
+          "crossings": 8,
+          "connectorCrossings": 0,
+          "offsetCrossings": 8,
+          "crossingsByAngle": [
+            0,
+            0,
+            2,
+            6
+          ],
+          "envelopePairs": 1549,
+          "shallowEnvelopePairs": 125,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "menteng-gondangdia": {
+        "turnDegrees": 2618,
+        "visibleServices": 20,
+        "lines": 196,
+        "stops": 49,
+        "labels": 12,
+        "segmentsUnder6px": 0,
+        "bends": 23,
+        "lengthPx": 6746,
+        "preferredAnglePercent": 19,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 118,
+        "frameMs": 24.6,
+        "finalInk": {
+          "crossings": 127,
+          "connectorCrossings": 127,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            14,
+            50,
+            63
+          ],
+          "envelopePairs": 164,
+          "shallowEnvelopePairs": 59,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "bundaran-hi-tosari": {
+        "turnDegrees": 739,
+        "visibleServices": 19,
+        "lines": 106,
+        "stops": 20,
+        "labels": 12,
+        "segmentsUnder6px": 0,
+        "bends": 10,
+        "lengthPx": 4201,
+        "preferredAnglePercent": 38,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 64,
+        "frameMs": 29.4,
+        "finalInk": {
+          "crossings": 25,
+          "connectorCrossings": 25,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            2,
+            11,
+            12
+          ],
+          "envelopePairs": 39,
+          "shallowEnvelopePairs": 22,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "sudirman-thamrin-monas": {
+        "turnDegrees": 8294,
+        "visibleServices": 34,
+        "lines": 532,
+        "stops": 101,
+        "labels": 25,
+        "segmentsUnder6px": 1,
+        "bends": 28,
+        "lengthPx": 12080,
+        "preferredAnglePercent": 40,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 383,
+        "frameMs": 27.3,
+        "finalInk": {
+          "crossings": 565,
+          "connectorCrossings": 564,
+          "offsetCrossings": 1,
+          "crossingsByAngle": [
+            26,
+            103,
+            230,
+            206
+          ],
+          "envelopePairs": 699,
+          "shallowEnvelopePairs": 281,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "casablanca-karet": {
+        "turnDegrees": 3009,
+        "visibleServices": 20,
+        "lines": 228,
+        "stops": 48,
+        "labels": 13,
+        "segmentsUnder6px": 0,
+        "bends": 47,
+        "lengthPx": 12801,
+        "preferredAnglePercent": 36,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 75,
+        "frameMs": 10.5,
+        "finalInk": {
+          "crossings": 99,
+          "connectorCrossings": 99,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            6,
+            38,
+            55
+          ],
+          "envelopePairs": 113,
+          "shallowEnvelopePairs": 30,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "csw-asean-blok-m": {
+        "turnDegrees": 118,
+        "visibleServices": 25,
+        "lines": 130,
+        "stops": 24,
+        "labels": 11,
+        "segmentsUnder6px": 0,
+        "bends": 14,
+        "lengthPx": 3785,
+        "preferredAnglePercent": 65,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 129,
+        "frameMs": 9.8,
+        "finalInk": {
+          "crossings": 46,
+          "connectorCrossings": 46,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            3,
+            6,
+            24,
+            13
+          ],
+          "envelopePairs": 76,
+          "shallowEnvelopePairs": 43,
+          "unrelatedStationContacts": 0
+        },
+        "expanded": {
+          "viewport": [
+            1621,
+            1038
+          ],
+          "camera": {
+            "x": 8261.352990477382,
+            "y": 4750.609956536137,
+            "k": 53.333333333333336,
+            "ratio": 50.58771293612803
+          },
+          "routes": 33,
+          "anchors": {
+            "P00017": [
+              -138.68644141413543,
+              -72.99580668505257
+            ],
+            "G00012": [
+              -144.45884819182544,
+              -85.68956668505257
+            ],
+            "G00087": [
+              -150.96100819182544,
+              -84.00656668505256
+            ],
+            "G00584": [
+              -128.44597895107643,
+              -85.19340935158365
+            ],
+            "G00728": [
+              -139.29844141413543,
+              -72.99580668505257
+            ],
+            "B06578P": [
+              -140.67544141413543,
+              -72.99580668505257
+            ],
+            "B06579P": [
+              -140.21644141413543,
+              -72.99580668505257
+            ],
+            "B08540P": [
+              -141.44044141413542,
+              -72.99580668505257
+            ]
+          },
+          "finalInk": {
+            "crossings": 587,
+            "connectorCrossings": 587,
+            "offsetCrossings": 0,
+            "crossingsByAngle": [
+              21,
+              70,
+              231,
+              265
+            ],
+            "envelopePairs": 626,
+            "shallowEnvelopePairs": 113,
+            "unrelatedStationContacts": 0
+          }
+        }
+      },
+      "simpang-kuningan-mampang": {
+        "turnDegrees": 2813,
+        "visibleServices": 28,
+        "lines": 157,
+        "stops": 20,
+        "labels": 7,
+        "segmentsUnder6px": 0,
+        "bends": 1,
+        "lengthPx": 2742,
+        "preferredAnglePercent": 23,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 118,
+        "frameMs": 9.6,
+        "finalInk": {
+          "crossings": 360,
+          "connectorCrossings": 360,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            7,
+            46,
+            117,
+            190
+          ],
+          "envelopePairs": 395,
+          "shallowEnvelopePairs": 82,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "senen": {
+        "turnDegrees": 2919,
+        "visibleServices": 19,
+        "lines": 206,
+        "stops": 34,
+        "labels": 8,
+        "segmentsUnder6px": 0,
+        "bends": 10,
+        "lengthPx": 3454,
+        "preferredAnglePercent": 15,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 152,
+        "frameMs": 12.5,
+        "finalInk": {
+          "crossings": 165,
+          "connectorCrossings": 165,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            4,
+            26,
+            77,
+            58
+          ],
+          "envelopePairs": 205,
+          "shallowEnvelopePairs": 78,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "bundaran-senayan": {
+        "turnDegrees": 1639,
+        "visibleServices": 20,
+        "lines": 79,
+        "stops": 8,
+        "labels": 3,
+        "segmentsUnder6px": 0,
+        "bends": 3,
+        "lengthPx": 3125,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 43,
+        "frameMs": 4.6,
+        "finalInk": {
+          "crossings": 31,
+          "connectorCrossings": 31,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            2,
+            12,
+            15,
+            2
+          ],
+          "envelopePairs": 31,
+          "shallowEnvelopePairs": 13,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "pengendapan-kahfi-ii": {
+        "turnDegrees": 538,
+        "visibleServices": 3,
+        "lines": 19,
+        "stops": 9,
+        "labels": 7,
+        "segmentsUnder6px": 0,
+        "bends": 0,
+        "lengthPx": 0,
+        "preferredAnglePercent": null,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 8,
+        "frameMs": 4.2,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "andara-margasatwa": {
+        "turnDegrees": 1704,
+        "visibleServices": 9,
+        "lines": 97,
+        "stops": 19,
+        "labels": 16,
+        "segmentsUnder6px": 0,
+        "bends": 2,
+        "lengthPx": 361,
+        "preferredAnglePercent": 33,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 47,
+        "frameMs": 9.2,
+        "finalInk": {
+          "crossings": 33,
+          "connectorCrossings": 33,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            1,
+            13,
+            19
+          ],
+          "envelopePairs": 47,
+          "shallowEnvelopePairs": 22,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "ragunan-jagakarsa": {
+        "turnDegrees": 3273,
+        "visibleServices": 17,
+        "lines": 154,
+        "stops": 51,
+        "labels": 22,
+        "segmentsUnder6px": 0,
+        "bends": 7,
+        "lengthPx": 2936,
+        "preferredAnglePercent": 31,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 47,
+        "frameMs": 9.9,
+        "finalInk": {
+          "crossings": 20,
+          "connectorCrossings": 20,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            12,
+            8
+          ],
+          "envelopePairs": 36,
+          "shallowEnvelopePairs": 21,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "kota-bambu-kemanggisan": {
+        "turnDegrees": 1703,
+        "visibleServices": 18,
+        "lines": 148,
+        "stops": 30,
+        "labels": 17,
+        "segmentsUnder6px": 0,
+        "bends": 13,
+        "lengthPx": 2519,
+        "preferredAnglePercent": 50,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 47,
+        "frameMs": 7,
+        "finalInk": {
+          "crossings": 5,
+          "connectorCrossings": 5,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            3,
+            0,
+            2
+          ],
+          "envelopePairs": 10,
+          "shallowEnvelopePairs": 7,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "slipi-petamburan": {
+        "turnDegrees": 3742,
+        "visibleServices": 21,
+        "lines": 103,
+        "stops": 14,
+        "labels": 2,
+        "segmentsUnder6px": 0,
+        "bends": 2,
+        "lengthPx": 1672,
+        "preferredAnglePercent": 8,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 44,
+        "frameMs": 35.4,
+        "finalInk": {
+          "crossings": 76,
+          "connectorCrossings": 74,
+          "offsetCrossings": 2,
+          "crossingsByAngle": [
+            1,
+            10,
+            19,
+            46
+          ],
+          "envelopePairs": 108,
+          "shallowEnvelopePairs": 18,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d41-sawangan": {
+        "turnDegrees": 1421,
+        "visibleServices": 1,
+        "lines": 96,
+        "stops": 11,
+        "labels": 11,
+        "segmentsUnder6px": 511,
+        "bends": 149,
+        "lengthPx": 10054,
+        "preferredAnglePercent": 34,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 32,
+        "frameMs": 7.8,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d11-depok-cibubur": {
+        "turnDegrees": 1525,
+        "visibleServices": 1,
+        "lines": 127,
+        "stops": 6,
+        "labels": 6,
+        "segmentsUnder6px": 2492,
+        "bends": 529,
+        "lengthPx": 26753,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 37,
+        "frameMs": 8.4,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d31-d32-cinere": {
+        "turnDegrees": 3963,
+        "visibleServices": 2,
+        "lines": 205,
+        "stops": 10,
+        "labels": 10,
+        "segmentsUnder6px": 4662,
+        "bends": 991,
+        "lengthPx": 41151,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 66,
+        "frameMs": 19.3,
+        "finalInk": {
+          "crossings": 2,
+          "connectorCrossings": 2,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "envelopePairs": 147,
+          "shallowEnvelopePairs": 83,
+          "unrelatedStationContacts": 0
+        }
+      }
+    },
+    "traces": [
+      {
+        "trip": "1-R07",
+        "route": "1",
+        "calls": [
+          [
+            "P00017",
+            "00"
+          ],
+          [
+            "G00012",
+            "00"
+          ],
+          [
+            "G00009",
+            "00"
+          ],
+          [
+            "G00696",
+            "00"
+          ],
+          [
+            "G00016",
+            "00"
+          ],
+          [
+            "G00017",
+            "00"
+          ],
+          [
+            "G00747",
+            "00"
+          ],
+          [
+            "G00690",
+            "00"
+          ],
+          [
+            "G00024",
+            "00"
+          ],
+          [
+            "G00027",
+            "00"
+          ],
+          [
+            "G00034",
+            "00"
+          ],
+          [
+            "G00038",
+            "00"
+          ],
+          [
+            "G00039",
+            "00"
+          ],
+          [
+            "G00753",
+            "00"
+          ],
+          [
+            "G00049",
+            "00"
+          ],
+          [
+            "G00050",
+            "00"
+          ],
+          [
+            "G00053",
+            "00"
+          ],
+          [
+            "G00055",
+            "00"
+          ],
+          [
+            "G00057",
+            "00"
+          ],
+          [
+            "G00060",
+            "00"
+          ]
+        ],
+        "localStrokes": 14
+      },
+      {
+        "trip": "6M-R07",
+        "route": "6M",
+        "calls": [
+          [
+            "G00639",
+            "00"
+          ],
+          [
+            "B08302P",
+            "00"
+          ],
+          [
+            "G00699",
+            "00"
+          ],
+          [
+            "G00733",
+            "00"
+          ],
+          [
+            "G00299",
+            "00"
+          ],
+          [
+            "G00296",
+            "00"
+          ],
+          [
+            "G00292",
+            "00"
+          ],
+          [
+            "G00286",
+            "00"
+          ],
+          [
+            "G00282",
+            "00"
+          ],
+          [
+            "G00280",
+            "00"
+          ],
+          [
+            "G00276",
+            "00"
+          ],
+          [
+            "G00426",
+            "00"
+          ],
+          [
+            "G00664",
+            "00"
+          ],
+          [
+            "G00014",
+            "00"
+          ],
+          [
+            "G00694",
+            "00"
+          ],
+          [
+            "G00010",
+            "00"
+          ],
+          [
+            "G00083",
+            "00"
+          ],
+          [
+            "G00728",
+            "00"
+          ]
+        ],
+        "localStrokes": 13
+      },
+      {
+        "trip": "8D-R05",
+        "route": "8D",
+        "calls": [
+          [
+            "B06578P",
+            "00"
+          ],
+          [
+            "B01437P",
+            "00"
+          ],
+          [
+            "G00087",
+            "00"
+          ],
+          [
+            "B01998P",
+            "00"
+          ],
+          [
+            "B03169P",
+            "00"
+          ],
+          [
+            "B02391P",
+            "00"
+          ],
+          [
+            "B04808P",
+            "00"
+          ],
+          [
+            "B05641P",
+            "00"
+          ],
+          [
+            "B01859P",
+            "00"
+          ],
+          [
+            "B05837P",
+            "00"
+          ],
+          [
+            "B00807P",
+            "00"
+          ],
+          [
+            "B00391P",
+            "00"
+          ],
+          [
+            "G00373",
+            "00"
+          ],
+          [
+            "B02616P",
+            "00"
+          ],
+          [
+            "B08460P",
+            "00"
+          ],
+          [
+            "B05731P",
+            "00"
+          ],
+          [
+            "B00599P",
+            "00"
+          ],
+          [
+            "B08458P",
+            "00"
+          ],
+          [
+            "B01241P",
+            "00"
+          ],
+          [
+            "B02752P",
+            "00"
+          ],
+          [
+            "B02753P",
+            "00"
+          ],
+          [
+            "B05532P",
+            "00"
+          ],
+          [
+            "B03978P",
+            "00"
+          ],
+          [
+            "B01600P",
+            "00"
+          ],
+          [
+            "B05861P",
+            "00"
+          ],
+          [
+            "B02749P",
+            "00"
+          ],
+          [
+            "B02368P",
+            "00"
+          ],
+          [
+            "B01597P",
+            "00"
+          ],
+          [
+            "B01439P",
+            "00"
+          ],
+          [
+            "B01636P",
+            "00"
+          ],
+          [
+            "B03565P",
+            "00"
+          ],
+          [
+            "B03011P",
+            "00"
+          ],
+          [
+            "B00617P",
+            "00"
+          ],
+          [
+            "B01374P",
+            "00"
+          ],
+          [
+            "B08431P",
+            "00"
+          ],
+          [
+            "B08432P",
+            "00"
+          ],
+          [
+            "B07883P",
+            "00"
+          ],
+          [
+            "B08433P",
+            "00"
+          ],
+          [
+            "B05015P",
+            "00"
+          ],
+          [
+            "B02451P",
+            "00"
+          ],
+          [
+            "B08434P",
+            "00"
+          ],
+          [
+            "B04576P",
+            "00"
+          ],
+          [
+            "B08435P",
+            "00"
+          ],
+          [
+            "B01113P",
+            "00"
+          ],
+          [
+            "B08436P",
+            "00"
+          ],
+          [
+            "B01209P",
+            "00"
+          ],
+          [
+            "B00620P",
+            "00"
+          ],
+          [
+            "B03714P",
+            "00"
+          ],
+          [
+            "B05832P",
+            "00"
+          ],
+          [
+            "B02450P",
+            "00"
+          ],
+          [
+            "B08438P",
+            "00"
+          ],
+          [
+            "B08391P",
+            "00"
+          ],
+          [
+            "B07868P",
+            "00"
+          ],
+          [
+            "B08439P",
+            "00"
+          ],
+          [
+            "B08440P",
+            "00"
+          ],
+          [
+            "B08441P",
+            "00"
+          ],
+          [
+            "B01781P",
+            "00"
+          ]
+        ],
+        "localStrokes": 11
+      },
+      {
+        "trip": "P11-R09",
+        "route": "P11",
+        "calls": [
+          [
+            "B07103P",
+            "00"
+          ],
+          [
+            "B00248P",
+            "00"
+          ],
+          [
+            "G00737",
+            "00"
+          ],
+          [
+            "G00007",
+            "00"
+          ],
+          [
+            "G00582",
+            "00"
+          ],
+          [
+            "G00584",
+            "00"
+          ],
+          [
+            "G00083",
+            "00"
+          ],
+          [
+            "B06579P",
+            "00"
+          ]
+        ],
+        "localStrokes": 16
+      },
+      {
+        "trip": "JAK.102-R04",
+        "route": "JAK.102",
+        "calls": [
+          [
+            "B05042P",
+            "00"
+          ],
+          [
+            "B04671P",
+            "00"
+          ],
+          [
+            "B02484P",
+            "00"
+          ],
+          [
+            "B02205P",
+            "00"
+          ],
+          [
+            "B03063P",
+            "00"
+          ],
+          [
+            "B04441P",
+            "00"
+          ],
+          [
+            "B03621P",
+            "00"
+          ],
+          [
+            "B03417P",
+            "00"
+          ],
+          [
+            "B01129P",
+            "00"
+          ],
+          [
+            "B07333P",
+            "00"
+          ],
+          [
+            "B07334P",
+            "00"
+          ],
+          [
+            "B07335P",
+            "00"
+          ],
+          [
+            "B03076P",
+            "00"
+          ],
+          [
+            "B02217P",
+            "00"
+          ],
+          [
+            "B01083P",
+            "00"
+          ],
+          [
+            "B05484P",
+            "00"
+          ],
+          [
+            "B05426P",
+            "00"
+          ],
+          [
+            "B02631P",
+            "00"
+          ],
+          [
+            "B07336P",
+            "00"
+          ],
+          [
+            "B07337P",
+            "00"
+          ],
+          [
+            "B07338P",
+            "00"
+          ],
+          [
+            "B05625P",
+            "00"
+          ],
+          [
+            "B05298P",
+            "00"
+          ],
+          [
+            "B03788P",
+            "00"
+          ],
+          [
+            "B00778P",
+            "00"
+          ],
+          [
+            "B02406P",
+            "00"
+          ],
+          [
+            "B00178P",
+            "00"
+          ],
+          [
+            "B01438P",
+            "00"
+          ],
+          [
+            "B08540P",
+            "10"
+          ]
+        ],
+        "localStrokes": 15
+      }
+    ]
+  }
+}
