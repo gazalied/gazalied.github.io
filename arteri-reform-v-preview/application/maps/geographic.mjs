@@ -1,4 +1,3 @@
-import {composeGeography} from '../cartography/geographic-composition.mjs';
 import {defaultDesign,designColor} from '../cartography/design-style.mjs';
 import {servicesAtStops,stationServices} from '../transit/station-services.mjs';
 import {drawStationSymbol,stationSymbol,stationSymbolHit} from '../cartography/station-symbols.mjs';
@@ -71,11 +70,34 @@ export class GeographicView {
     this.options(opt);
     if(fit&&this.needsFit)this.fit();
   }
+  geographicPaths(design){
+    const feed=this.feed,limit=design?.geographic.displacement??0;
+    const previous=this.geographicJob;
+    if(previous?.feed===feed&&previous.limit===limit)return previous.shapes;
+    previous?.worker?.terminate();
+    const job=this.geographicJob={feed,limit,shapes:feed.geometry};
+    if(!limit)return job.shapes;
+    try{
+      const worker=job.worker=new Worker(new URL('../workers/geographic-worker.mjs',import.meta.url),{type:'module'});
+      const finish=()=>{worker.terminate();job.worker=null;};
+      worker.onmessage=({data})=>{
+        finish();
+        if(this.geographicJob!==job)return;
+        const offsets=new Map(data);
+        job.shapes=feed.geometry.map((shape,index)=>offsets.has(index)?
+          {...shape,coords:offsets.get(index),displaced:true}:shape);
+        this.features(this.opt?.styleConfig??design);
+      };
+      worker.onerror=finish;
+      worker.postMessage({feed:{geometry:feed.geometry,routes:feed.routes.map(({id,type})=>({id,type}))},limit});
+    }catch(_){job.worker?.terminate();job.worker=null;}
+    return job.shapes;
+  }
   features(design=this.opt?.styleConfig){
     if(!this.feed)return;
     this.style=design??defaultDesign;
     const routes=new Map(this.feed.routes.map(r=>[r.id,r]));
-    const shapes=design?composeGeography(this.feed,design.geographic.displacement):this.feed.geometry;
+    const shapes=this.geographicPaths(design);
     this.shapes=fc(shapes.map(g=>f('LineString',g.coords,{rid:g.route,key:g.key||'',pattern:g.pattern||'',source:g.source,
       displaced:!!g.displaced,color:designColor(this.style,routes.get(g.route),g.route,false),night:designColor(this.style,routes.get(g.route),g.route,true)})));
     const {stations,byStop}=resolveStations(this.feed);
