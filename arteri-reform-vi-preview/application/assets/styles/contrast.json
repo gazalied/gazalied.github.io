@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "High contrast",
+  "layout": {"angularSystem": "flexible", "bendPenalty": 2.55, "density": 1.15, "clearance": 0.15},
+  "routes": {"width": 0.136, "gap": 0.049, "casing": 0.028, "cornerRadius": 0.34, "palette": ["#006bc2", "#a4132b", "#00704f", "#8140a7", "#8a4b00"]},
+  "stations": {"shared": "connected-dots", "radius": 3.4, "outline": 2, "fill": "#ffffff"},
+  "labels": {"font": "system-ui", "size": 12, "halo": 3.5},
+  "background": {"color": "#ffffff", "night": "#111518"},
+  "crossings": {"treatment": "junction-casing"}
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": "Locality",
+  "layout": {"angularSystem": "octilinear", "bendPenalty": 2.2, "density": 1, "clearance": 0.10},
+  "routes": {"width": 0.114, "gap": 0.039, "casing": 0.023, "cornerRadius": 0.30, "cap": "round", "join": "round", "opacity": 1, "palette": [], "colors": {}},
+  "stations": {"shared": "connected-dots", "radius": 3.4, "outline": 1.4, "fill": "#ffffff", "directional": "triangle", "transfers": "source-only"},
+  "labels": {"font": "PT Sans", "size": 13, "halo": 2.5, "badges": true},
+  "background": {"color": "#f8faff", "night": "#171d28", "context": true},
+  "crossings": {"treatment": "junction-casing"},
+  "scale": {"network": 2.55, "locality": 6.4, "details": 22},
+  "geographic": {"displacement": 10}
+}

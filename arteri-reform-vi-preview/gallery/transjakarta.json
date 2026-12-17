@@ -1,0 +1,1214 @@
+{
+  "file": "external pinned feed (not distributed)",
+  "key": "transjakarta",
+  "hash": "6f0c4f9161f3e930efe72d0cefc205dcbcb5fd74d9b8f013a3343d23131fc297",
+  "allCounts": {
+    "routes": 241,
+    "stops": 7875,
+    "patterns": 691,
+    "trips": 694
+  },
+  "selectedRoutes": 241,
+  "imports": 591,
+  "node": "v24.24.0",
+  "baseline": null,
+  "alphaBundle": null,
+  "preTarget": null,
+  "reformIV": null,
+  "candidate": {
+    "compileMs": 4462,
+    "profile": {
+      "corridorMatch": 1326.6,
+      "passengerGraph": 1536.7,
+      "patternGraph": 893.5,
+      "movementScene": 704.9
+    },
+    "maxRssMiB": 678,
+    "serializedBytes": 24711520,
+    "semantics": {
+      "passengerStops": 7875,
+      "unplaced": 0,
+      "attachedStops": 7875,
+      "missingRoutes": 0,
+      "patterns": 691,
+      "empty": 0,
+      "broken": 0,
+      "discontinuousPatterns": 0,
+      "foreignArcs": 0,
+      "missingPlatforms": 0,
+      "unorderedCalls": 0
+    },
+    "diagnostics": {
+      "runs": 844,
+      "junctions": 6165,
+      "relaxed": 0,
+      "covered": 241,
+      "sourceEdges": 7002,
+      "certifiedEdges": 7002,
+      "constrainedPorts": 879,
+      "throughPairs": 6158,
+      "spineVertices": 14388,
+      "lockedAnchors": 6165,
+      "channels": 7002,
+      "contractedPatterns": 690,
+      "stationaryPatterns": 0,
+      "denseEvidenceCells": 3243,
+      "sparseEvidenceEdges": 764
+    },
+    "locations": {
+      "full-network": {
+        "turnDegrees": 89494,
+        "visibleServices": 241,
+        "lines": 7002,
+        "stops": 88,
+        "labels": 61,
+        "segmentsUnder6px": 10253,
+        "bends": 1521,
+        "lengthPx": 21502,
+        "preferredAnglePercent": 30,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 0,
+        "frameMs": 35.8,
+        "finalInk": {
+          "crossings": 186,
+          "connectorCrossings": 0,
+          "offsetCrossings": 186,
+          "crossingsByAngle": [
+            9,
+            17,
+            69,
+            91
+          ],
+          "envelopePairs": 4635,
+          "shallowEnvelopePairs": 1,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "menteng-gondangdia": {
+        "turnDegrees": 9779,
+        "visibleServices": 34,
+        "lines": 430,
+        "stops": 97,
+        "labels": 79,
+        "segmentsUnder6px": 1,
+        "bends": 15,
+        "lengthPx": 9053,
+        "preferredAnglePercent": 38,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 223,
+        "frameMs": 19.3,
+        "finalInk": {
+          "crossings": 366,
+          "connectorCrossings": 300,
+          "offsetCrossings": 66,
+          "crossingsByAngle": [
+            52,
+            60,
+            119,
+            135
+          ],
+          "envelopePairs": 665,
+          "shallowEnvelopePairs": 295,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "bundaran-hi-tosari": {
+        "turnDegrees": 6333,
+        "visibleServices": 39,
+        "lines": 307,
+        "stops": 62,
+        "labels": 43,
+        "segmentsUnder6px": 3,
+        "bends": 22,
+        "lengthPx": 7612,
+        "preferredAnglePercent": 28,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 165,
+        "frameMs": 9.5,
+        "finalInk": {
+          "crossings": 170,
+          "connectorCrossings": 94,
+          "offsetCrossings": 76,
+          "crossingsByAngle": [
+            12,
+            21,
+            83,
+            54
+          ],
+          "envelopePairs": 300,
+          "shallowEnvelopePairs": 95,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "sudirman-thamrin-monas": {
+        "turnDegrees": 21775,
+        "visibleServices": 65,
+        "lines": 905,
+        "stops": 177,
+        "labels": 89,
+        "segmentsUnder6px": 2,
+        "bends": 63,
+        "lengthPx": 16581,
+        "preferredAnglePercent": 32,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 537,
+        "frameMs": 36.8,
+        "finalInk": {
+          "crossings": 1679,
+          "connectorCrossings": 1089,
+          "offsetCrossings": 590,
+          "crossingsByAngle": [
+            101,
+            181,
+            685,
+            712
+          ],
+          "envelopePairs": 3748,
+          "shallowEnvelopePairs": 1887,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "casablanca-karet": {
+        "turnDegrees": 16604,
+        "visibleServices": 49,
+        "lines": 868,
+        "stops": 162,
+        "labels": 81,
+        "segmentsUnder6px": 0,
+        "bends": 15,
+        "lengthPx": 6910,
+        "preferredAnglePercent": 28,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 359,
+        "frameMs": 26.3,
+        "finalInk": {
+          "crossings": 799,
+          "connectorCrossings": 596,
+          "offsetCrossings": 203,
+          "crossingsByAngle": [
+            31,
+            65,
+            316,
+            387
+          ],
+          "envelopePairs": 2488,
+          "shallowEnvelopePairs": 1369,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "csw-asean-blok-m": {
+        "turnDegrees": 2542,
+        "visibleServices": 34,
+        "lines": 245,
+        "stops": 34,
+        "labels": 15,
+        "segmentsUnder6px": 0,
+        "bends": 20,
+        "lengthPx": 10534,
+        "preferredAnglePercent": 40,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 165,
+        "frameMs": 5.8,
+        "finalInk": {
+          "crossings": 413,
+          "connectorCrossings": 396,
+          "offsetCrossings": 17,
+          "crossingsByAngle": [
+            3,
+            49,
+            129,
+            232
+          ],
+          "envelopePairs": 543,
+          "shallowEnvelopePairs": 105,
+          "unrelatedStationContacts": 0
+        },
+        "expanded": {
+          "viewport": [
+            1565,
+            1189
+          ],
+          "camera": {
+            "x": 5619.82131605076,
+            "y": 3437.2084728994982,
+            "k": 53.333333333333336,
+            "ratio": 44.740004717340604
+          },
+          "routes": 33,
+          "anchors": {
+            "P00017": [
+              -89.84719529739824,
+              -47.60091036798415
+            ],
+            "G00012": [
+              -98.6911712090784,
+              -53.995381689539435
+            ],
+            "G00087": [
+              -101.42639469353021,
+              -52.108178011335205
+            ],
+            "G00584": [
+              -79.97315465837326,
+              -61.06897180924594
+            ],
+            "G00728": [
+              -92.85765129472045,
+              -45.53259592448524
+            ],
+            "B06578P": [
+              -92.13896172197826,
+              -47.72269565103486
+            ],
+            "B06579P": [
+              -91.83339286536759,
+              -47.706457613294766
+            ],
+            "B08540P": [
+              -92.87448981492331,
+              -45.68466651413814
+            ]
+          },
+          "finalInk": {
+            "crossings": 541,
+            "connectorCrossings": 526,
+            "offsetCrossings": 15,
+            "crossingsByAngle": [
+              3,
+              52,
+              164,
+              322
+            ],
+            "envelopePairs": 728,
+            "shallowEnvelopePairs": 113,
+            "unrelatedStationContacts": 0
+          }
+        }
+      },
+      "simpang-kuningan-mampang": {
+        "turnDegrees": 10192,
+        "visibleServices": 36,
+        "lines": 469,
+        "stops": 54,
+        "labels": 16,
+        "segmentsUnder6px": 0,
+        "bends": 2,
+        "lengthPx": 4033,
+        "preferredAnglePercent": 31,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 168,
+        "frameMs": 9.7,
+        "finalInk": {
+          "crossings": 816,
+          "connectorCrossings": 531,
+          "offsetCrossings": 285,
+          "crossingsByAngle": [
+            37,
+            32,
+            275,
+            472
+          ],
+          "envelopePairs": 1239,
+          "shallowEnvelopePairs": 263,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "senen": {
+        "turnDegrees": 2330,
+        "visibleServices": 19,
+        "lines": 245,
+        "stops": 50,
+        "labels": 32,
+        "segmentsUnder6px": 0,
+        "bends": 9,
+        "lengthPx": 6185,
+        "preferredAnglePercent": 45,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 121,
+        "frameMs": 9.8,
+        "finalInk": {
+          "crossings": 172,
+          "connectorCrossings": 157,
+          "offsetCrossings": 15,
+          "crossingsByAngle": [
+            5,
+            32,
+            70,
+            65
+          ],
+          "envelopePairs": 235,
+          "shallowEnvelopePairs": 67,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "bundaran-senayan": {
+        "turnDegrees": 13631,
+        "visibleServices": 20,
+        "lines": 121,
+        "stops": 12,
+        "labels": 7,
+        "segmentsUnder6px": 0,
+        "bends": 0,
+        "lengthPx": 1458,
+        "preferredAnglePercent": 30,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 30,
+        "frameMs": 2.8,
+        "finalInk": {
+          "crossings": 28,
+          "connectorCrossings": 13,
+          "offsetCrossings": 15,
+          "crossingsByAngle": [
+            5,
+            6,
+            9,
+            8
+          ],
+          "envelopePairs": 44,
+          "shallowEnvelopePairs": 12,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "pengendapan-kahfi-ii": {
+        "turnDegrees": 283,
+        "visibleServices": 3,
+        "lines": 25,
+        "stops": 15,
+        "labels": 15,
+        "segmentsUnder6px": 0,
+        "bends": 3,
+        "lengthPx": 3264,
+        "preferredAnglePercent": 24,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 9,
+        "frameMs": 1.7,
+        "finalInk": {
+          "crossings": 1,
+          "connectorCrossings": 1,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "envelopePairs": 8,
+          "shallowEnvelopePairs": 2,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "andara-margasatwa": {
+        "turnDegrees": 2644,
+        "visibleServices": 11,
+        "lines": 199,
+        "stops": 54,
+        "labels": 48,
+        "segmentsUnder6px": 0,
+        "bends": 13,
+        "lengthPx": 5986,
+        "preferredAnglePercent": 47,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 99,
+        "frameMs": 3.6,
+        "finalInk": {
+          "crossings": 73,
+          "connectorCrossings": 57,
+          "offsetCrossings": 16,
+          "crossingsByAngle": [
+            6,
+            15,
+            30,
+            22
+          ],
+          "envelopePairs": 283,
+          "shallowEnvelopePairs": 153,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "ragunan-jagakarsa": {
+        "turnDegrees": 3641,
+        "visibleServices": 19,
+        "lines": 296,
+        "stops": 98,
+        "labels": 81,
+        "segmentsUnder6px": 0,
+        "bends": 27,
+        "lengthPx": 6943,
+        "preferredAnglePercent": 39,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 102,
+        "frameMs": 6.8,
+        "finalInk": {
+          "crossings": 76,
+          "connectorCrossings": 54,
+          "offsetCrossings": 22,
+          "crossingsByAngle": [
+            11,
+            13,
+            25,
+            27
+          ],
+          "envelopePairs": 288,
+          "shallowEnvelopePairs": 139,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "kota-bambu-kemanggisan": {
+        "turnDegrees": 9204,
+        "visibleServices": 33,
+        "lines": 399,
+        "stops": 69,
+        "labels": 34,
+        "segmentsUnder6px": 0,
+        "bends": 19,
+        "lengthPx": 8420,
+        "preferredAnglePercent": 46,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 208,
+        "frameMs": 11.7,
+        "finalInk": {
+          "crossings": 600,
+          "connectorCrossings": 349,
+          "offsetCrossings": 251,
+          "crossingsByAngle": [
+            17,
+            66,
+            260,
+            257
+          ],
+          "envelopePairs": 989,
+          "shallowEnvelopePairs": 197,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "slipi-petamburan": {
+        "turnDegrees": 1415,
+        "visibleServices": 21,
+        "lines": 123,
+        "stops": 17,
+        "labels": 15,
+        "segmentsUnder6px": 0,
+        "bends": 13,
+        "lengthPx": 7248,
+        "preferredAnglePercent": 33,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 38,
+        "frameMs": 5.5,
+        "finalInk": {
+          "crossings": 67,
+          "connectorCrossings": 67,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            3,
+            4,
+            13,
+            47
+          ],
+          "envelopePairs": 85,
+          "shallowEnvelopePairs": 13,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d41-sawangan": {
+        "turnDegrees": 866,
+        "visibleServices": 1,
+        "lines": 50,
+        "stops": 11,
+        "labels": 11,
+        "segmentsUnder6px": 932,
+        "bends": 231,
+        "lengthPx": 15961,
+        "preferredAnglePercent": 31,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 24,
+        "frameMs": 4.3,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d11-depok-cibubur": {
+        "turnDegrees": 616,
+        "visibleServices": 1,
+        "lines": 102,
+        "stops": 6,
+        "labels": 6,
+        "segmentsUnder6px": 1973,
+        "bends": 442,
+        "lengthPx": 25380,
+        "preferredAnglePercent": 33,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 36,
+        "frameMs": 5,
+        "finalInk": {
+          "crossings": 0,
+          "connectorCrossings": 0,
+          "offsetCrossings": 0,
+          "crossingsByAngle": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "envelopePairs": 0,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "d31-d32-cinere": {
+        "turnDegrees": 6515,
+        "visibleServices": 2,
+        "lines": 151,
+        "stops": 8,
+        "labels": 8,
+        "segmentsUnder6px": 2940,
+        "bends": 679,
+        "lengthPx": 37396,
+        "preferredAnglePercent": 35,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 52,
+        "frameMs": 7.4,
+        "finalInk": {
+          "crossings": 4,
+          "connectorCrossings": 3,
+          "offsetCrossings": 1,
+          "crossingsByAngle": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "envelopePairs": 120,
+          "shallowEnvelopePairs": 10,
+          "unrelatedStationContacts": 0
+        }
+      }
+    },
+    "traces": [
+      {
+        "trip": "1-R07",
+        "route": "1",
+        "calls": [
+          [
+            "P00017",
+            "00"
+          ],
+          [
+            "G00012",
+            "00"
+          ],
+          [
+            "G00009",
+            "00"
+          ],
+          [
+            "G00696",
+            "00"
+          ],
+          [
+            "G00016",
+            "00"
+          ],
+          [
+            "G00017",
+            "00"
+          ],
+          [
+            "G00747",
+            "00"
+          ],
+          [
+            "G00690",
+            "00"
+          ],
+          [
+            "G00024",
+            "00"
+          ],
+          [
+            "G00027",
+            "00"
+          ],
+          [
+            "G00034",
+            "00"
+          ],
+          [
+            "G00038",
+            "00"
+          ],
+          [
+            "G00039",
+            "00"
+          ],
+          [
+            "G00753",
+            "00"
+          ],
+          [
+            "G00049",
+            "00"
+          ],
+          [
+            "G00050",
+            "00"
+          ],
+          [
+            "G00053",
+            "00"
+          ],
+          [
+            "G00055",
+            "00"
+          ],
+          [
+            "G00057",
+            "00"
+          ],
+          [
+            "G00060",
+            "00"
+          ]
+        ],
+        "localStrokes": 24
+      },
+      {
+        "trip": "6M-R07",
+        "route": "6M",
+        "calls": [
+          [
+            "G00639",
+            "00"
+          ],
+          [
+            "B08302P",
+            "00"
+          ],
+          [
+            "G00699",
+            "00"
+          ],
+          [
+            "G00733",
+            "00"
+          ],
+          [
+            "G00299",
+            "00"
+          ],
+          [
+            "G00296",
+            "00"
+          ],
+          [
+            "G00292",
+            "00"
+          ],
+          [
+            "G00286",
+            "00"
+          ],
+          [
+            "G00282",
+            "00"
+          ],
+          [
+            "G00280",
+            "00"
+          ],
+          [
+            "G00276",
+            "00"
+          ],
+          [
+            "G00426",
+            "00"
+          ],
+          [
+            "G00664",
+            "00"
+          ],
+          [
+            "G00014",
+            "00"
+          ],
+          [
+            "G00694",
+            "00"
+          ],
+          [
+            "G00010",
+            "00"
+          ],
+          [
+            "G00083",
+            "00"
+          ],
+          [
+            "G00728",
+            "00"
+          ]
+        ],
+        "localStrokes": 15
+      },
+      {
+        "trip": "8D-R05",
+        "route": "8D",
+        "calls": [
+          [
+            "B06578P",
+            "00"
+          ],
+          [
+            "B01437P",
+            "00"
+          ],
+          [
+            "G00087",
+            "00"
+          ],
+          [
+            "B01998P",
+            "00"
+          ],
+          [
+            "B03169P",
+            "00"
+          ],
+          [
+            "B02391P",
+            "00"
+          ],
+          [
+            "B04808P",
+            "00"
+          ],
+          [
+            "B05641P",
+            "00"
+          ],
+          [
+            "B01859P",
+            "00"
+          ],
+          [
+            "B05837P",
+            "00"
+          ],
+          [
+            "B00807P",
+            "00"
+          ],
+          [
+            "B00391P",
+            "00"
+          ],
+          [
+            "G00373",
+            "00"
+          ],
+          [
+            "B02616P",
+            "00"
+          ],
+          [
+            "B08460P",
+            "00"
+          ],
+          [
+            "B05731P",
+            "00"
+          ],
+          [
+            "B00599P",
+            "00"
+          ],
+          [
+            "B08458P",
+            "00"
+          ],
+          [
+            "B01241P",
+            "00"
+          ],
+          [
+            "B02752P",
+            "00"
+          ],
+          [
+            "B02753P",
+            "00"
+          ],
+          [
+            "B05532P",
+            "00"
+          ],
+          [
+            "B03978P",
+            "00"
+          ],
+          [
+            "B01600P",
+            "00"
+          ],
+          [
+            "B05861P",
+            "00"
+          ],
+          [
+            "B02749P",
+            "00"
+          ],
+          [
+            "B02368P",
+            "00"
+          ],
+          [
+            "B01597P",
+            "00"
+          ],
+          [
+            "B01439P",
+            "00"
+          ],
+          [
+            "B01636P",
+            "00"
+          ],
+          [
+            "B03565P",
+            "00"
+          ],
+          [
+            "B03011P",
+            "00"
+          ],
+          [
+            "B00617P",
+            "00"
+          ],
+          [
+            "B01374P",
+            "00"
+          ],
+          [
+            "B08431P",
+            "00"
+          ],
+          [
+            "B08432P",
+            "00"
+          ],
+          [
+            "B07883P",
+            "00"
+          ],
+          [
+            "B08433P",
+            "00"
+          ],
+          [
+            "B05015P",
+            "00"
+          ],
+          [
+            "B02451P",
+            "00"
+          ],
+          [
+            "B08434P",
+            "00"
+          ],
+          [
+            "B04576P",
+            "00"
+          ],
+          [
+            "B08435P",
+            "00"
+          ],
+          [
+            "B01113P",
+            "00"
+          ],
+          [
+            "B08436P",
+            "00"
+          ],
+          [
+            "B01209P",
+            "00"
+          ],
+          [
+            "B00620P",
+            "00"
+          ],
+          [
+            "B03714P",
+            "00"
+          ],
+          [
+            "B05832P",
+            "00"
+          ],
+          [
+            "B02450P",
+            "00"
+          ],
+          [
+            "B08438P",
+            "00"
+          ],
+          [
+            "B08391P",
+            "00"
+          ],
+          [
+            "B07868P",
+            "00"
+          ],
+          [
+            "B08439P",
+            "00"
+          ],
+          [
+            "B08440P",
+            "00"
+          ],
+          [
+            "B08441P",
+            "00"
+          ],
+          [
+            "B01781P",
+            "00"
+          ]
+        ],
+        "localStrokes": 13
+      },
+      {
+        "trip": "P11-R09",
+        "route": "P11",
+        "calls": [
+          [
+            "B07103P",
+            "00"
+          ],
+          [
+            "B00248P",
+            "00"
+          ],
+          [
+            "G00737",
+            "00"
+          ],
+          [
+            "G00007",
+            "00"
+          ],
+          [
+            "G00582",
+            "00"
+          ],
+          [
+            "G00584",
+            "00"
+          ],
+          [
+            "G00083",
+            "00"
+          ],
+          [
+            "B06579P",
+            "00"
+          ]
+        ],
+        "localStrokes": 19
+      },
+      {
+        "trip": "JAK.102-R04",
+        "route": "JAK.102",
+        "calls": [
+          [
+            "B05042P",
+            "00"
+          ],
+          [
+            "B04671P",
+            "00"
+          ],
+          [
+            "B02484P",
+            "00"
+          ],
+          [
+            "B02205P",
+            "00"
+          ],
+          [
+            "B03063P",
+            "00"
+          ],
+          [
+            "B04441P",
+            "00"
+          ],
+          [
+            "B03621P",
+            "00"
+          ],
+          [
+            "B03417P",
+            "00"
+          ],
+          [
+            "B01129P",
+            "00"
+          ],
+          [
+            "B07333P",
+            "00"
+          ],
+          [
+            "B07334P",
+            "00"
+          ],
+          [
+            "B07335P",
+            "00"
+          ],
+          [
+            "B03076P",
+            "00"
+          ],
+          [
+            "B02217P",
+            "00"
+          ],
+          [
+            "B01083P",
+            "00"
+          ],
+          [
+            "B05484P",
+            "00"
+          ],
+          [
+            "B05426P",
+            "00"
+          ],
+          [
+            "B02631P",
+            "00"
+          ],
+          [
+            "B07336P",
+            "00"
+          ],
+          [
+            "B07337P",
+            "00"
+          ],
+          [
+            "B07338P",
+            "00"
+          ],
+          [
+            "B05625P",
+            "00"
+          ],
+          [
+            "B05298P",
+            "00"
+          ],
+          [
+            "B03788P",
+            "00"
+          ],
+          [
+            "B00778P",
+            "00"
+          ],
+          [
+            "B02406P",
+            "00"
+          ],
+          [
+            "B00178P",
+            "00"
+          ],
+          [
+            "B01438P",
+            "00"
+          ],
+          [
+            "B08540P",
+            "10"
+          ]
+        ],
+        "localStrokes": 17
+      }
+    ]
+  }
+}

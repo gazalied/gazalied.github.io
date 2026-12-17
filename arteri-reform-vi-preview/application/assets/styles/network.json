@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "Network",
+  "layout": {"angularSystem": "multilinear", "bendPenalty": 2.7, "density": 0.86},
+  "routes": {"width": 0.087, "gap": 0.035, "casing": 0.017, "cornerRadius": 0.24, "palette": ["#255276", "#377158", "#955842", "#655487"]},
+  "stations": {"shared": "capsule", "radius": 2.1, "directional": "circle"},
+  "labels": {"size": 10, "badges": false},
+  "background": {"color": "#f9f6ef", "context": false},
+  "scale": {"network": 3.2, "locality": 7.5}
+}
