@@ -1,0 +1,123 @@
+{
+  "file": "external pinned feed (not distributed)",
+  "key": "portland",
+  "hash": "2718d4ac361f1bd6dda60ee484eb959848e9f5f535ebba65df72632988238f3b",
+  "allCounts": {
+    "routes": 15,
+    "stops": 718,
+    "patterns": 105,
+    "trips": 2932
+  },
+  "selectedRoutes": 15,
+  "imports": 514,
+  "node": "v24.24.0",
+  "baseline": null,
+  "alphaBundle": null,
+  "preTarget": null,
+  "reformIV": null,
+  "candidate": {
+    "compileMs": 1202,
+    "profile": {
+      "corridorMatch": 337.7,
+      "passengerGraph": 418.9,
+      "patternGraph": 379,
+      "movementScene": 65.6
+    },
+    "maxRssMiB": 292,
+    "serializedBytes": 1770115,
+    "semantics": {
+      "passengerStops": 718,
+      "unplaced": 0,
+      "attachedStops": 718,
+      "missingRoutes": 0,
+      "patterns": 105,
+      "empty": 0,
+      "broken": 0,
+      "discontinuousPatterns": 0,
+      "foreignArcs": 0,
+      "missingPlatforms": 0,
+      "unorderedCalls": 0
+    },
+    "diagnostics": {
+      "runs": 74,
+      "junctions": 657,
+      "relaxed": 0,
+      "covered": 15,
+      "sourceEdges": 713,
+      "certifiedEdges": 713,
+      "constrainedPorts": 47,
+      "throughPairs": 639,
+      "spineVertices": 1360,
+      "lockedAnchors": 657,
+      "channels": 713,
+      "contractedPatterns": 93,
+      "stationaryPatterns": 0,
+      "denseEvidenceCells": 85,
+      "sparseEvidenceEdges": 99
+    },
+    "locations": {
+      "full-network": {
+        "turnDegrees": 8042,
+        "visibleServices": 15,
+        "lines": 713,
+        "stops": 91,
+        "labels": 57,
+        "segmentsUnder6px": 710,
+        "bends": 145,
+        "lengthPx": 4280,
+        "preferredAnglePercent": 25,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 0,
+        "frameMs": 19.7,
+        "finalInk": {
+          "crossings": 10,
+          "connectorCrossings": 0,
+          "offsetCrossings": 10,
+          "crossingsByAngle": [
+            2,
+            0,
+            3,
+            5
+          ],
+          "envelopePairs": 159,
+          "shallowEnvelopePairs": 0,
+          "unrelatedStationContacts": 0
+        }
+      },
+      "portland-central": {
+        "turnDegrees": 8066,
+        "visibleServices": 14,
+        "lines": 290,
+        "stops": 101,
+        "labels": 72,
+        "segmentsUnder6px": 7,
+        "bends": 35,
+        "lengthPx": 7798,
+        "preferredAnglePercent": 33,
+        "parallelConflict": {
+          "pairs": 0,
+          "pixels": 0
+        },
+        "transitions": 178,
+        "frameMs": 26.8,
+        "finalInk": {
+          "crossings": 140,
+          "connectorCrossings": 101,
+          "offsetCrossings": 39,
+          "crossingsByAngle": [
+            5,
+            28,
+            67,
+            40
+          ],
+          "envelopePairs": 493,
+          "shallowEnvelopePairs": 218,
+          "unrelatedStationContacts": 0
+        }
+      }
+    }
+  }
+}
