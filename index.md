@@ -18,8 +18,8 @@ title: gazalied
 > ## apps
 > ### [clock](https://gazalied.github.io/clock/)
 > ### [greader](https://gazalied.github.io/greader)
-> ### [orbit](https://grab-orbit-3d-tracker.gazali-ed.chatgpt.site)
-> ### [transmania](https://transmania-gazali.gazali-ed.chatgpt.site)
-> ### [aeroway](https://aeroway-gazali.gazali-ed.chatgpt.site)
+> ### [orbit](https://gazalied.github.io/orbit/)
+> ### [transmania](https://gazalied.github.io/transmania/)
+> ### [aeroway](https://gazalied.github.io/aeroway/)
 > ### [alarms](https://gazalied.github.io/music-app/)
 > ### [sat math](https://gazalied.github.io/sat-math/)
