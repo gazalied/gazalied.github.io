@@ -20,3 +20,6 @@ title: gazalied
 > ### [greader](https://gazalied.github.io/greader)
 > ### [orbit](https://grab-orbit-3d-tracker.gazali-ed.chatgpt.site)
 > ### [transmania](https://transmania-gazali.gazali-ed.chatgpt.site)
+> ### [aeroway](https://aeroway-gazali.gazali-ed.chatgpt.site)
+> ### [alarms](https://gazalied.github.io/music-app/)
+> ### [sat math](https://gazalied.github.io/sat-math/)
